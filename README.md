@@ -48,8 +48,7 @@ This repo is where I track what I learn every day. Instead of scattered notes, e
 26 Oct 2026 |Mini Project |Explored 2,240 customers across 22 columns: wine and meat make up about 78% of spend, only 15% accepted the last campaign, and I found data issues (24 missing incomes, a 666,666 income outlier, 3 impossible birth years).Work in progress. Next I’ll clean the data, build features like total spend and age, then try customer segmentation.|
 28 Oct 2026 |Learned PyTorch tensor basics today| creating tensors (rand, zeros, ones, randint), dtype handling, in-place ops (add_), reshape/transpose, and indexing/slicing with torch.flip for reversing.Also understood broadcasting rules (dimensions must match or be 1) and the difference between element-wise mul and matmul.|
 23 Nov 2026 | Perceptron & Activation Functions | Trained scikit-learn's `Perceptron` on the AND, OR and XOR logic gates.Inspected the learned weights and bias for each gate and checked accuracy with `accuracy_score` and `classification_report`.Plotted expected vs predicted outputs for the OR gate. Implemented and plotted five activation functions in NumPy: step, sigmoid, tanh, ReLU and softmax.|
-
-
+30 Nov 2026 |Iris Flower Classification | Dataset: Iris, 150 samples, 4 features, 3 balanced classes.Pipeline: stratified split → scale (fit on train only) → MLP (10, 10) → evaluate.Test accuracy: 96.7% (29 of 30 correct), with train accuracy 97.5%.Cross-validated accuracy: about 95.3% (±4.5).Only error: one versicolor flower predicted as virginica.
 ## 🛠️ Tools & Tech
 -- Python
 - Jupyter Notebook
@@ -63,4 +62,5 @@ This repo is where I track what I learn every day. Instead of scattered notes, e
 - Commit messages describe what was learned that day
 
 ## ⭐ Feel free to follow along as this grows!
+
 
